@@ -5,7 +5,7 @@ on:
   release:
     types: [published]
   schedule:
-    - cron: '*/5 * * * *'
+    - cron: '23 */3 * * *'
   push:
     # Branches alone: the tag a release makes would start a second run, which can take the place of the release's own in the queue.
     branches: ['**']
