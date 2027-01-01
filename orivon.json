@@ -1,0 +1,7 @@
+{
+  "id": "com.example.tally",
+  "name": "Tally",
+  "build": { "command": "npm run build", "output": "dist" },
+  "capabilities": {},
+  "gate": { "title": "Tally", "description": "A button that counts" }
+}
