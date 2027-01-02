@@ -16,7 +16,7 @@ permissions: {}
 
 jobs:
   publish:
-    uses: OrivonBrowser/orivon-publish/.github/workflows/publish.yml@v1
+    uses: OrivonBrowser/orivon-publish/.github/workflows/publish.yml@main
     permissions:
       contents: write
       issues: write
